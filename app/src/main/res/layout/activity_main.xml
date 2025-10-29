@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/text_estado_puerta"
+        android:layout_width="371dp"
+        android:layout_height="109dp"
+        android:layout_marginBottom="24dp"
+        android:background="#F44336"
+        android:gravity="center"
+        android:text="CERRADA"
+        android:textColor="@android:color/white"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btn_abrir"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="ABRIR PUERTA REMOTAMENTE"
+        android:textSize="18sp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Registro de Eventos:"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp"/>
+
+    <ScrollView
+        android:layout_width="354dp"
+        android:layout_height="409dp"
+        android:layout_weight="1"
+        android:background="#f0f0f0"
+        android:padding="8dp">
+
+        <TextView
+            android:id="@+id/text_registros"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="--- Inicio del Sistema ---\nContador de Aperturas: 0"
+            android:textColor="#333333"
+            android:textSize="14sp" />
+    </ScrollView>
+</LinearLayout>
